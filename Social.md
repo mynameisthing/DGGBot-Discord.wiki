@@ -1,4 +1,3 @@
-# Social
 
 Add or Remove Social media account from being automatically checked.
 
