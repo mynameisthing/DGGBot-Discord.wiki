@@ -6,9 +6,9 @@ Add or Remove Social media account from being automatically checked.
 #### Twitter
 Command:
 
-`!social add twitter twitterName guildChannel hexColor checkFrequency`
+`!twitter add twitterName guildChannel hexColor checkFrequency`
 
-`!social add twitter omnidestiny #fuck-with-bernard #1da1f2 10`
+`!twitter add omnidestiny #fuck-with-bernard #1da1f2 10`
 
 |Parameter |Type|
 |----------|------------------------------------------------------------|
@@ -21,9 +21,9 @@ Command:
 #### Youtube
 Command:
 
-`!social add youtube youtubeName guildChannel hexColor checkFrequency`
+`!youtube add youtubeName guildChannel hexColor checkFrequency`
 
-`!social add youtube destiny #fuck-with-bernard  #cd201f 300`
+`!youtube add destiny #fuck-with-bernard  #cd201f 300`
 
 |Parameter |Type|
 |----------|------------------------------------------------------------|
@@ -32,12 +32,12 @@ Command:
 |hexColor       |This is the color the embed should. Please provide the color in a hex format e.g. #FF851B           |
 |checkFrequency   |How often the bot should check the account in **SECONDS**. Cant be less than five                 |
 
-#### Youtube
+#### Twitch
 Command:
 
-`!social add twitch twitchChannel guildChannel hexColor checkFrequency deleteMessage pinMessage discordMessage`
+`!twitch add twitch twitchChannel guildChannel hexColor checkFrequency deleteMessage pinMessage discordMessage`
 
-`!social add twitch destiny #fuck-with-bernard #cd201f 60 false false Destiny is now live at <https://www.destiny.gg/bigscreen>. Check <#291758537808412690> for all the deets.`
+`!twitch add twitch destiny #fuck-with-bernard #cd201f 60 false false Destiny is now live at <https://www.destiny.gg/bigscreen>. Check <#291758537808412690> for all the deets.`
 
 |Parameter |Type|
 |----------|------------------------------------------------------------|
