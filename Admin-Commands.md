@@ -38,7 +38,7 @@ Command:
 `!twitch add twitchChannel guildChannel`
 
 `!twitch add destiny #fuck-with-bernard`
-
+The bot will then ask for the hexColorm,discordMessage, and priority
 |Parameter |Type|
 |----------|------------------------------------------------------------|
 |twitchName  |Account name for user e.g. destiny                                                                |
