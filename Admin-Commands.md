@@ -40,11 +40,15 @@ Command:
 `!twitch add twitchChannel guildChannel`
 
 `!twitch add destiny #fuck-with-bernard`
+
 The bot will then ask for the hexColorm,discordMessage, and priority
+
+
 |Parameter |Type|
 |----------|------------------------------------------------------------|
 |twitchName  |Account name for user e.g. destiny                                                                |
 |guildChannel |Channel name for the bot to post in can be either name or id. e.g. #DestinyHub or 283012703159844864  |
 |hexColor       |This is the color the embed should. Please provide the color in a hex format e.g. #FF851B           |
-|discordMessage  |Message to be sent along with the embed e.g. "Destiny is now live at <https://www.destiny.gg/bigscreen>. |Check <#291758537808412690> for all the deets."|
+|discordMessage  |Message to be sent along with the embed e.g. Destiny is now live at <https://www.destiny.gg/bigscreen>. Check <#291758537808412690> for all the deets.|
+
 
