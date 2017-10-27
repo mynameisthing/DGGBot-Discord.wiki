@@ -11,6 +11,7 @@ Command:
 
 `!twitter add omnidestiny #fuck-with-bernard #1da1f2`
 
+
 |Parameter |Type|
 |----------|------------------------------------------------------------|
 |twitterName  |Account name for user e.g. omnidestiny                                                                |
