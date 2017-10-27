@@ -1,6 +1,6 @@
 
 Add or Remove Social media account from being automatically checked.
-
+Hex Colore can be found here http://htmlcolorcodes.com
 ### Adding Accounts
 
 #### Twitter
