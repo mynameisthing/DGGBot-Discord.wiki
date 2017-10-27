@@ -6,31 +6,31 @@ Add or Remove Social media account from being automatically checked.
 #### Twitter
 Command:
 
-`!twitter add twitterName guildChannel hexColor checkFrequency`
+`!twitter add twitterName guildChannel hexColor`
 
-`!twitter add omnidestiny #fuck-with-bernard #1da1f2 10`
+`!twitter add omnidestiny #fuck-with-bernard #1da1f2`
 
 |Parameter |Type|
 |----------|------------------------------------------------------------|
 |twitterName  |Account name for user e.g. omnidestiny                                                                |
 |guildChannel |Channel name for the bot to post in can be either name or id. e.g. #DestinyHub or 283012703159844864  |
 |hexColor       |This is the color the embed should. Please provide the color in a hex format e.g. #FF851B           |
-|checkFrequency   |How often the bot should check the account in **SECONDS**. Cant be less than five                 |
+
 
 
 #### Youtube
 Command:
 
-`!youtube add youtubeName guildChannel hexColor checkFrequency`
+`!youtube add youtubeName guildChannel hexColor`
 
-`!youtube add destiny #fuck-with-bernard  #cd201f 300`
+`!youtube add destiny #fuck-with-bernard  #cd201f`
 
 |Parameter |Type|
 |----------|------------------------------------------------------------|
 |youtubeName  |Account name for user e.g. destiny                                                                |
 |guildChannel |Channel name for the bot to post in can be either name or id. e.g. #DestinyHub or 283012703159844864  |
 |hexColor       |This is the color the embed should. Please provide the color in a hex format e.g. #FF851B           |
-|checkFrequency   |How often the bot should check the account in **SECONDS**. Cant be less than five                 |
+
 
 #### Twitch
 Command:
